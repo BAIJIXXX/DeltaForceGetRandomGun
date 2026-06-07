@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>三角洲行动 - 武器抽奖</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1 class="page-title">三角洲行动 · 武器抽奖</h1>
+
+    <!-- 栏位1：抽取你的武器 -->
+    <div class="draw-card" data-pool="weapon">
+      <div class="draw-card-title">抽取你的武器</div>
+      <div class="result-area">
+        <span class="result-text" id="result-weapon">点击抽奖开始</span>
+      </div>
+      <div class="btn-group">
+        <button class="btn-draw" id="draw-weapon">抽奖</button>
+        <button class="btn-settings" id="settings-weapon" title="设置奖池">⚙</button>
+      </div>
+    </div>
+
+    <!-- 栏位2：你的改装预算 -->
+    <div class="draw-card" data-pool="budget">
+      <div class="draw-card-title">你的改装预算</div>
+      <div class="result-area">
+        <span class="result-text" id="result-budget">点击抽奖开始</span>
+      </div>
+      <div class="btn-group">
+        <button class="btn-draw" id="draw-budget">抽奖</button>
+        <button class="btn-settings" id="settings-budget" title="设置奖池">⚙</button>
+      </div>
+    </div>
+
+    <!-- 栏位3：你的改装要求 -->
+    <div class="draw-card" data-pool="requirement">
+      <div class="draw-card-title">你的改装要求</div>
+      <div class="result-area">
+        <span class="result-text" id="result-requirement">点击抽奖开始</span>
+      </div>
+      <div class="btn-group">
+        <button class="btn-draw" id="draw-requirement">抽奖</button>
+        <button class="btn-settings" id="settings-requirement" title="设置奖池">⚙</button>
+      </div>
+    </div>
+
+    <!-- 栏位4：本局特殊要求 -->
+    <div class="draw-card" data-pool="special">
+      <div class="draw-card-title">本局特殊要求</div>
+      <div class="result-area">
+        <span class="result-text" id="result-special">点击抽奖开始</span>
+      </div>
+      <div class="btn-group">
+        <button class="btn-draw" id="draw-special">抽奖</button>
+        <button class="btn-settings" id="settings-special" title="设置奖池">⚙</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 设置 Modal -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal-content">
+      <div class="modal-header">
+        <span class="modal-title" id="modal-title">编辑奖池</span>
+        <button class="modal-close-btn" id="modal-close">✕</button>
+      </div>
+      <div class="modal-body">
+        <div id="modal-items-list"></div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn-add-item" id="modal-add-item">+ 添加新项目</button>
+        <button class="btn-reset" id="modal-reset">恢复默认</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- JS 加载顺序：defaults -> pool -> app -->
+  <script src="js/defaults.js"></script>
+  <script src="js/pool.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
